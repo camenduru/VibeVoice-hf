@@ -3,6 +3,7 @@ accelerate==1.6.0
 aiortc
 av
 diffusers
+flash-attn
 librosa
 ml-collections
 numpy
