@@ -12,3 +12,4 @@ torch
 tqdm
 transformers
 git+https://github.com/microsoft/VibeVoice.git
+flash-attn --no-build-isolation
