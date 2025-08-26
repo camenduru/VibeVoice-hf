@@ -281,7 +281,6 @@ class VibeVoiceDemo:
         else:
             print("No example scripts were loaded")
 
-    @spaces.GPU
     def _get_num_speakers_from_script(self, script: str) -> int:
         """Determine the number of unique speakers in a script."""
         import re
@@ -710,7 +709,7 @@ Or paste text directly and it will auto-assign speakers.""",
                 # The generator will yield multiple times
                 final_log = "Starting generation..."
                 
-                for streaming_audio, complete_audio, log, streaming_visible in demo_instance.generate_podcast_streaming(
+                for streaming_audio, complete_audio, log, streaming_visible in demo_instance.generate_podcast(
                     num_speakers=int(num_speakers),
                     script=script,
                     speaker_1=speakers[0],
