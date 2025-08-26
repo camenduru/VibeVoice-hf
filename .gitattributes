@@ -33,3 +33,15 @@ saved_model/**/* filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text
 *.zst filter=lfs diff=lfs merge=lfs -text
 *tfevents* filter=lfs diff=lfs merge=lfs -text
+example/1p_EN2CH.mp4 filter=lfs diff=lfs merge=lfs -text
+example/2p_see_u_again.mp4 filter=lfs diff=lfs merge=lfs -text
+example/4p_climate_45min.mp4 filter=lfs diff=lfs merge=lfs -text
+voices/en-Alice_woman.wav filter=lfs diff=lfs merge=lfs -text
+voices/en-Alice_woman_bgm.wav filter=lfs diff=lfs merge=lfs -text
+voices/en-Carter_man.wav filter=lfs diff=lfs merge=lfs -text
+voices/en-Frank_man.wav filter=lfs diff=lfs merge=lfs -text
+voices/en-Maya_woman.wav filter=lfs diff=lfs merge=lfs -text
+voices/in-Samuel_man.wav filter=lfs diff=lfs merge=lfs -text
+voices/zh-Anchen_man_bgm.wav filter=lfs diff=lfs merge=lfs -text
+voices/zh-Bowen_man.wav filter=lfs diff=lfs merge=lfs -text
+voices/zh-Xinran_woman.wav filter=lfs diff=lfs merge=lfs -text
