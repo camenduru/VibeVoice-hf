@@ -1,0 +1,13 @@
+absl-py
+accelerate==1.6.0
+aiortc
+av
+diffusers
+librosa
+ml-collections
+numpy
+scipy
+soundfile
+torch
+tqdm
+transformers
