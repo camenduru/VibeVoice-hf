@@ -29,7 +29,7 @@ class VibeVoiceDemo:
         self.processor = None
         self.model = None
         self.available_voices = {}
-        self.load_model()
+        #self.load_model()
         self.setup_voice_presets()
         self.load_example_scripts()
 
@@ -82,6 +82,7 @@ class VibeVoiceDemo:
         This is a non-streaming function.
         """
         try:
+            self.load_model()
             # 1. Set generating state and validate inputs
             self.is_generating = True
             
