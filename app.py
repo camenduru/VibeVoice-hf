@@ -31,6 +31,9 @@ from transformers import set_seed
 logging.set_verbosity_info()
 logger = logging.get_logger(__name__)
 
+import os
+os.environ["FLASH_ATTENTION_2"] = "0"
+
 
 class VibeVoiceDemo:
     def __init__(self, model_path: str, device: str = "cuda", inference_steps: int = 5):
@@ -59,7 +62,7 @@ class VibeVoiceDemo:
             self.model_path,
             torch_dtype=torch.bfloat16,
             device_map='cuda',
-            attn_implementation="flash_attention_2",
+            attn_implementation="sdpa" 
         )
         self.model.eval()
         
